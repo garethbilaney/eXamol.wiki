@@ -1,0 +1,1 @@
+https://github.com/GaBil100/eXamine-eXamol-/tree/stand-alone/documents/manual/creating_new_molecules
